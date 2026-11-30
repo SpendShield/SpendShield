@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes blobFloat1 {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  33% {
+    transform: translate3d(60px, -50px, 0) scale(1.12);
+  }
+  66% {
+    transform: translate3d(-40px, 40px, 0) scale(0.95);
+  }
+  100% {
+    transform: translate3d(50px, 25px, 0) scale(1.06);
+  }
+}
+
+@keyframes blobFloat2 {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  33% {
+    transform: translate3d(-70px, 60px, 0) scale(1.15);
+  }
+  66% {
+    transform: translate3d(40px, -45px, 0) scale(0.92);
+  }
+  100% {
+    transform: translate3d(-45px, -30px, 0) scale(1.08);
+  }
+}
+
+@keyframes blobFloat3 {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  33% {
+    transform: translate3d(50px, 70px, 0) scale(1.14);
+  }
+  66% {
+    transform: translate3d(-60px, -35px, 0) scale(0.94);
+  }
+  100% {
+    transform: translate3d(30px, -55px, 0) scale(1.05);
+  }
+}
+
+.animate-blob-1 {
+  animation: blobFloat1 16s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.animate-blob-2 {
+  animation: blobFloat2 20s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.animate-blob-3 {
+  animation: blobFloat3 18s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+/* Custom sleek thin scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.45);
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.7);
+}
+
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.45) transparent;
+}
+
+/* Visible sleek horizontal scrollbar for filter pills */
+.horizontal-pill-scrollbar::-webkit-scrollbar {
+  height: 4px;
+}
+
+.horizontal-pill-scrollbar::-webkit-scrollbar-track {
+  background: rgba(241, 245, 249, 0.8);
+  border-radius: 9999px;
+}
+
+.horizontal-pill-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.65);
+  border-radius: 9999px;
+}
+
+.horizontal-pill-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(99, 102, 241, 0.8);
+}
+
+.horizontal-pill-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.65) rgba(241, 245, 249, 0.8);
+}
+
+/* Completely hidden scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
